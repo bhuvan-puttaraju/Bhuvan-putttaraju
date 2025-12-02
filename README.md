@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Bhuvan</h1>
+<h1 align="center">Hi 👋, I'm Bhuvan P</h1>
 <h3 align="center">Aspiring Data Scientist @ Imarticus Learning | Exploring ML, AI & analytics | Curious mind decoding patterns, models & real-world problems.</h3>
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=bhuvan-puttaraju" alt="bhuvan-puttaraju" /></a> </p>
