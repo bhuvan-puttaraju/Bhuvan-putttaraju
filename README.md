@@ -3,11 +3,11 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=bhuvan-puttaraju" alt="bhuvan-puttaraju" /></a> </p>
 
-- 🌱 I’m currently learning **Programming & Frameworks: Python (NumPy, Pandas, Matplotlib, Seaborn), MySQL. Data Visualization Tools: Power BI, Tableau. Data Science Skills: EDA, Regression, Classification, Clustering, Random Forest, Model Evaluation. Statistical & Analytical Skills: Probability, Hypothesis Testing, ANOVA Testing**
+- 🌱 Worked on **Programming & Frameworks: Python (NumPy, Pandas, Matplotlib, Seaborn), MySQL. Data Visualization Tools: Power BI, Tableau. Data Science Skills: EDA, Regression, Classification, Clustering, Random Forest, Model Evaluation. Statistical & Analytical Skills: Probability, Hypothesis Testing, ANOVA Testing**
 
-- 🔭 Worked on **Machine Learning based Military Object Detection System**
+- 🔭 Worked on **Machine Learning, Deep Learning**
 
-- 🔭 Worked on **AI-Agent-Chatbot**
+- 🔭 Worked on **AI-Agents**
 
 - 👨‍💻 All of my projects are available at [https://github.com/bhuvan-puttaraju](https://github.com/bhuvan-puttaraju)
 
